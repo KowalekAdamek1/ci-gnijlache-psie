@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autofarm_freerotation",
+  "version": "${version}",
+  "name": "AutoFarm Free Rotation (cosmetic addon)",
+  "description": "Client-side cosmetic head sway toggle for third-person view.",
+  "authors": ["AutoFarm project"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.autofarmfreerotation.FreeRotationClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
