@@ -1,3 +1,4 @@
+
 name: Build AutoFarm FreeRotation
 
 on:
@@ -20,13 +21,14 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+          cache: gradle
 
-      - name: Set up Gradle
+      - name: Set up Gradle 9.2.0
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.14'
+          gradle-version: '9.2.0'
 
-      - name: Build mod
+      - name: Build AutoFarm
         run: gradle build --no-daemon
 
       - name: Upload JAR
@@ -34,3 +36,4 @@ jobs:
         with:
           name: AutoFarm-FreeRotation
           path: build/libs/*.jar
+          if-no-files-found: error
